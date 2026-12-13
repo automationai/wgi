@@ -1,0 +1,699 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>2027 春季选课 · Bay Area and Silicon Valley Speed Skating Club</title>
+<style>
+:root{--ink:#10233f;--muted:#4b6078;--rule:#d9e3ed;--blue:#1453bc;--pale:#f4f8fd;--teal:#007265;color:var(--ink);background:#fff;font:100%/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif}
+*{box-sizing:border-box}body,h1,h2,h3,p{margin:0}button,summary,a{-webkit-tap-highlight-color:transparent}button{border:0;color:inherit;background:none;font:inherit;cursor:pointer;padding:0}a{color:var(--blue);text-underline-offset:3px}button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #ec8325;outline-offset:3px}
+.frame{width:min(1112px,91%);margin:auto}.brand,.tools,.controls,.line,.fees,.fees>p,.date,.raterow,.legend,summary,.titleline{display:flex;align-items:center}.controls,.line,.raterow,.fees>p{justify-content:space-between}
+/* Share the logo with the homepage. The draft has no incoming links on the live site. */
+.bar{max-width:1440px;margin:0 auto;padding:14px 4%;background:white;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.club-links{display:flex;align-items:center;gap:clamp(18px,2.1vw,36px);font-size:1rem;white-space:nowrap}
+.club-links a{text-decoration:none;font-weight:550;color:#0b0b21;padding:10px 0}
+.club-links a:hover,.club-links a:focus-visible{text-decoration:underline;text-underline-offset:5px}
+.club-links .trial{background:#10233f;color:white;border-radius:6px;padding:10px 18px}
+@media screen and (max-width:1140px){
+ .bar{gap:16px}.bar .brand{gap:14px}.bar .name{max-width:21em;font-size:1.06rem}
+ .club-links{font-size:.95rem;gap:18px}
+}
+@media screen and (max-width:870px){
+ .bar{display:block}.bar .name{max-width:28em}
+ .club-links{justify-content:space-between;gap:6px;padding-top:5px;border-top:1px solid var(--rule);margin-top:10px}
+ .club-links .trial{background:none;color:var(--blue);padding:10px 0}
+}
+@media screen and (max-width:420px){
+ .bar .name{font-size:clamp(.83rem,3.8vw,1rem)}
+ .bar .brand{gap:10px}
+ .club-links{font-size:clamp(.8rem,3.6vw,.94rem)}
+}
+@media print{.club-links{display:none}}
+.brand{width:fit-content;max-width:100%;gap:28px;text-decoration:none;color:#0b0b21}
+.brand-mark{display:block;flex:none;width:80px;height:auto}
+.name{font-family:Arial,"Helvetica Neue",sans-serif;font-weight:600;font-size:1.25rem;letter-spacing:-.012em;line-height:1.25;text-wrap:pretty}
+.tools{gap:12px;border-left:1px solid var(--rule);padding-left:16px;margin-left:4px;flex-shrink:0}
+.controls h2{margin-right:auto}.langs{display:flex;padding:3px;background:#edf2f8;border-radius:8px}
+.langs button{padding:5px 12px;min-height:34px;border-radius:6px;font-size:.91rem;font-weight:600;color:var(--muted)}.langs button[aria-pressed=true]{color:var(--ink);background:white;box-shadow:0 1px 4px #101f3530}
+.ico{height:1.1em;width:1.1em;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex-shrink:0;vertical-align:-.18em}
+#print{padding:8px;line-height:1;color:var(--muted)}#print svg{width:22px;height:22px}
+.hero{position:relative;isolation:isolate;overflow:hidden;background:#0c2444;color:white;padding:36px 0 39px}
+.track{position:absolute;right:0;top:0;height:100%;width:58%;z-index:-1}
+h1{font-weight:760;font-size:clamp(2.25rem,4vw,3.45rem);letter-spacing:-.035em;line-height:1.2}
+.titleline{flex-wrap:wrap;gap:18px;margin-bottom:15px}.tag{font-size:.88rem;color:#b6f9f2;border:1px solid #539899;border-radius:5px;padding:2px 9px;font-weight:600}
+.date{gap:10px;color:#e6f3ff;font-weight:510;font-size:1.07rem}.date .ico{color:#7ce4dc}.divider{height:17px;width:1px;background:#718399;margin:0 6px}.tz{font-size:.9rem;color:#c3d7ed}
+main{padding:32px 0 54px}.controls{gap:12px;flex-wrap:wrap}h2{font-size:1.55rem;font-weight:720;letter-spacing:-.02em}
+.filters{display:flex;align-items:center;gap:4px}.filters button{border-radius:7px;padding:8px 12px;color:var(--muted);font-size:.95rem;font-weight:600;min-height:41px;white-space:nowrap}.filters button:hover,#print:hover{background:#eef4f9}.filters [aria-pressed=true],.filters button[aria-pressed=true]:hover{color:white;background:var(--blue)}
+.note{color:var(--muted);font-size:.95rem;margin:8px 0 20px}
+/* Weekly tuition is shown once per program. */
+#schedule{display:grid;gap:24px}
+.program{--accent:var(--teal);--tint:#e9f7f3}
+.program.training{--accent:#134fa8;--tint:#eaf3ff}
+.program-heading{display:flex;align-items:center;gap:16px;padding:13px 20px;background:var(--tint);color:var(--accent);border-radius:9px}
+.program-heading h3{display:flex;align-items:center;gap:11px;line-height:1.3;font-size:1.24rem;letter-spacing:-.015em;font-weight:700}
+.program-heading h3 .ico{width:1.42em;height:1.42em}
+.tuition{margin-left:auto;display:flex;align-items:baseline;gap:7px;white-space:nowrap;font-size:.98rem;font-weight:550;line-height:1.2}
+.tuition data{font-weight:730;font-size:1.68rem;letter-spacing:-.035em;font-variant-numeric:tabular-nums}
+.program-heading h3>span{text-wrap:balance}
+.activity{line-height:1.48}
+.activity strong{display:block;font-size:1.074rem;letter-spacing:-.02em}
+.condition{display:block;font-size:.945rem;color:var(--muted);margin-top:5px}
+[data-admission="separate"] .condition{color:#124da9;font-weight:540}
+.weekday{font-weight:690;font-size:1.09rem;letter-spacing:-.01em}
+.when{display:grid;align-items:center;grid-template-columns:minmax(112px,.87fr) minmax(164px,1.24fr);column-gap:8px;align-self:center}
+.time{white-space:nowrap;font-size:1.04rem;color:#233d59;font-weight:550}
+.item+.item{border-top:1px solid var(--rule)}.item{position:relative;display:grid;grid-template-columns:32% minmax(0,1fr) 180px;align-items:start;gap:0 16px;padding:17px 20px}
+.when,.place,.dates{line-height:1.48;min-width:0}.city{font-size:1.11rem;font-weight:685;letter-spacing:-.02em}.time,.date,.n{font-variant-numeric:tabular-nums}
+.kids{font-size:.86rem;color:#006659;font-weight:600;background:#e2f7ef;border-radius:4px;padding:3px 8px;margin-left:11px;white-space:nowrap;display:inline-block;vertical-align:2px;letter-spacing:0}
+.venue{font-weight:450;font-size:1rem}.place a,.winterplace a{display:inline-flex;gap:5px;align-items:flex-start;color:var(--muted);text-decoration:none;font-size:.95rem;margin-top:5px;line-height:1.5}.place a:hover,.winterplace a:hover{text-decoration:underline;color:var(--blue)}.place .ico,.winterplace .ico{margin-top:3px;color:var(--blue)}
+details{display:contents}details::details-content{grid-column:1/-1;min-width:0}summary{grid-column:3;grid-row:1;justify-self:end;text-align:right;list-style:none;cursor:pointer;gap:13px;min-height:48px;line-height:1.5}summary::-webkit-details-marker{display:none}.n{display:block;color:var(--blue);font-size:1.03rem;font-weight:650}summary:hover .n{text-decoration:underline;text-underline-offset:4px}.range{display:block;white-space:nowrap;font-size:.92rem;color:var(--muted);margin-top:5px}
+summary .ico{color:var(--blue);width:19px;height:19px}details[open] summary .ico{transform:rotate(180deg)}
+.months{grid-column:1/-1;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));background:var(--pale);padding:16px 10px;gap:0;margin-top:18px;border-radius:9px;font-variant-numeric:tabular-nums}
+.month{padding:0 10px;text-align:center;line-height:1.65;font-size:.92rem}.month+.month{border-left:1px solid var(--rule)}.month b{display:block;color:var(--muted);font-size:.9rem;margin-bottom:4px}.month time{white-space:nowrap}
+[hidden]{display:none!important}
+.winter{margin-top:27px;border-radius:14px;background:#eff6fe;display:grid;grid-template-columns:1.3fr 1fr;gap:32px;padding:28px 32px}
+.legend{gap:7px;color:#124da9;font-size:.94rem;font-weight:650;margin-bottom:5px}.winter h2{font-size:1.45rem}.winterplace{margin-bottom:15px}.slot{font-size:1.05rem;font-weight:650}.fine{font-size:.92rem;color:var(--muted);margin-top:5px}.fine a{white-space:nowrap}
+.fees{align-items:stretch;flex-direction:column;align-self:center;background:white;border-radius:9px;padding:11px 22px 16px;border:1px solid #dae6f4}.fees>p{gap:12px;padding:9px 0}.fees>p+p{border-top:1px solid var(--rule)}.fees strong{font-size:1.35rem;letter-spacing:-.015em}.unit{font-size:.88rem;color:var(--muted);margin-left:5px;white-space:nowrap}.fees .fine{border-top:1px solid var(--rule);padding-top:11px;margin:0}
+footer{margin-top:32px;text-align:center;font-size:.9rem;color:var(--muted)}
+html:lang(en) [lang=zh-Hans],html:lang(zh) [lang=en]{display:none}
+@media(max-width:1050px){
+.when{display:block;align-self:start}.time{margin-top:4px;font-size:.97rem}.item{padding-inline:15px}.item{grid-template-columns:26% minmax(0,1fr) 155px;gap:0 10px}.venue{display:block}.sep{display:none}.months{grid-template-columns:repeat(3,1fr);row-gap:15px}.month:nth-child(4){border:0}.winter{gap:18px;padding:24px}.track{width:48%}}
+@media(max-width:830px){
+.program-heading{padding:12px 14px}.item{padding:15px 12px 18px;grid-template-columns:28% minmax(0,1fr) 155px}.program-heading h3{font-size:1.13rem}.hero{padding:28px 0 30px}.track{opacity:.57;width:45%}.winter{grid-template-columns:1fr}
+}
+@media(max-width:680px){
+.frame{width:90%}.langs button{padding:4px 9px;font-size:.88rem}#print{display:none}
+.hero{padding:24px 0}.track{width:48%;opacity:.42;right:-17%}.titleline{gap:12px;margin-bottom:12px}h1{font-size:clamp(1.75rem,7.3vw,2.35rem)}.tag{font-size:.78rem;padding:1px 6px}
+.date{font-size:.96rem;gap:7px}.tz{font-size:.82rem}.divider{margin:0 3px}
+main{padding-top:23px}.controls{gap:8px}h2{font-size:1.35rem}.filters{margin:3px 0;justify-content:space-between}.filters button{font-size:.91rem;padding:8px clamp(5px,1.8vw,10px);min-height:40px}.note{font-size:.9rem;margin-bottom:16px}
+#schedule{gap:17px}.program-heading{padding:12px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px 10px}
+.program-heading h3{font-size:1.07rem;gap:7px}.program-heading h3 .ico{width:1.3em;height:1.3em}
+.tuition{font-size:.9rem;gap:4px}.tuition data{font-size:1.38rem}
+
+.weekday{font-size:1.04rem}.when{align-self:start}.item{grid-template-columns:minmax(0,1fr) auto;gap:12px 8px;padding:12px 0 17px}.when{grid-column:1;grid-row:1}.place{grid-column:1/-1;grid-row:2}.time,.city{font-size:1.04rem}.time{font-size:.96rem;margin-top:3px}.n{font-size:.99rem}.range{font-size:.88rem;margin-top:3px}summary{grid-column:2;gap:4px}summary .ico{width:16px}
+.venue{display:inline;font-size:.97rem}.sep{display:inline}.place a,.winterplace a{font-size:.91rem;margin-top:4px}.months{grid-template-columns:repeat(2,minmax(0,1fr));margin:0;padding:13px 0}.month+.month{border-left:none}.month:nth-child(even){border-left:1px solid var(--rule)}.month{padding:0 4px}.winter{padding:19px 16px;gap:15px;margin-top:17px}.winter h2{font-size:1.27rem}.slot{font-size:1rem}.fees{padding:6px 14px 13px}.fees>p{gap:4px}.unit{font-size:.84rem}.fees strong{font-size:1.22rem}footer{margin-top:20px}
+}
+@media(max-width:390px){.filters{gap:1px}.filters button{font-size:.875rem;padding:6px 4px}.program-heading{padding:11px 9px}.program-heading h3{font-size:1rem}.tuition{font-size:.88rem}.tuition data{font-size:1.3rem}.langs button{padding:4px 7px}.divider,.tz{display:none}.time{font-size:.97rem}html:lang(en) h1{font-size:clamp(1.19rem,6.35vw,1.55rem)}.range{font-size:.82rem}.item{gap:11px 3px}.titleline{gap:6px}.tag{padding:2px 4px;font-size:.75rem}.unit{display:block;margin-left:0}.fees>p>span:last-child{text-align:right}}
+@media screen and (max-width:960px){
+ .controls .filters{order:3;flex:0 0 100%}
+ .tools{padding:0;border:none;margin:0}
+}
+@media screen and (max-width:480px){
+ html:lang(en) h1{font-size:clamp(1.19rem,6.35vw,1.86rem)}
+ html:lang(en) .tuition{flex-direction:column;align-items:flex-end;gap:1px}
+ .filters{gap:0}
+}
+@media screen and (max-width:715px){
+ .bar{padding:12px 5%}
+ .brand{gap:clamp(10px,3vw,21px)}
+ .brand-mark{width:clamp(56px,13vw,72px)}
+ .name{font-size:clamp(.96rem,3.8vw,1.16rem);line-height:1.29;max-width:17em}
+}
+@media screen and (max-width:389px){
+ .name{font-size:clamp(.84rem,3.95vw,.96rem)}
+ .brand-mark{width:52px}
+ .controls h2{font-size:clamp(1rem,5.1vw,1.25rem)}
+}
+@media screen and (min-width:961px){
+ .training .item{grid-template-columns:17% 22% minmax(0,1fr) 168px;column-gap:14px}
+ .training summary{grid-column:4}
+ .training .when{display:block;align-self:start}
+ .training .time{margin-top:5px;font-size:.98rem}
+ .training .venue{display:block}
+ .training .sep{display:none}
+ .training .place a{margin-top:4px}
+}
+@media screen and (min-width:1120px){
+ .training .venue,.training .sep{display:inline}
+}
+@media screen and (max-width:960px){
+ .training .item{grid-template-columns:27% minmax(0,1fr) 157px;row-gap:9px}
+ .training .activity{grid-column:2;grid-row:1}
+ .training .place{grid-column:2/-1;grid-row:2}
+ .training .venue,.training .sep{display:inline}
+ .activity strong{font-size:1.03rem}
+ .condition{margin-top:3px;font-size:.92rem}
+}
+@media screen and (max-width:680px){
+ .training .item{grid-template-columns:minmax(0,1fr) auto;row-gap:10px}
+ .training .activity{grid-column:1/-1;grid-row:2;display:flex;gap:4px 12px;align-items:baseline;flex-wrap:wrap}
+ .training .place{grid-column:1/-1;grid-row:3}
+ .condition{margin-top:0}
+ .activity strong{font-size:1rem}
+ .filters button{padding-inline:7px}
+}
+@media screen and (max-width:390px){
+ .filters button{padding-inline:4px;font-size:.875rem}
+}
+@media print{
+ .training .item{grid-template-columns:20% 24% minmax(0,1fr) auto;column-gap:8px}
+ .training summary{grid-column:4}
+ .activity strong{font-size:10pt}
+ .condition{font-size:9pt;margin-top:3px}
+
+.bar{padding:0 0 8px}.brand{gap:18px}.brand-mark{width:58px}.name{font-size:14pt}
+@page{size:letter;margin:12mm}body{font-size:10pt}.frame{width:100%}.hero{background:white;color:var(--ink);padding:1rem 0}.date,.tz,.tag,.date .ico{color:var(--ink)}.track,.tools,.filters,summary .ico,footer{display:none}main{padding:0}.titleline{margin-bottom:4px}h1{font-size:24pt}h2{font-size:16pt}.item{padding:6px 8px;grid-template-columns:24% minmax(0,1fr) auto;break-inside:avoid}#schedule{display:block}.program{break-inside:avoid;margin-top:9px}.program-heading{border:1px solid var(--rule);padding:6px 10px;gap:10px}.program-heading h3{font-size:11pt}.tuition{font-size:10pt}.tuition data{font-size:14pt}.program[hidden]{display:block!important}.when{display:block}.weekday{font-size:10pt}.time{margin-top:0}.winter{margin-top:10px}.item[hidden]{display:grid!important}.venue{display:inline}.sep{display:inline}.months{display:none!important}.winter{break-inside:avoid;padding:13px;grid-template-columns:1.3fr 1fr;border:1px solid var(--rule)}.fees{padding:5px 12px}.note{margin-bottom:10px}.time,.city,.slot{font-size:11pt}.venue,.place a,.winterplace a,.range,.note,.n,.fine,.unit{font-size:10pt}}
+/* Keep the estimate visible as families compare the programs. */
+:root{--bar-height:96px}
+html{scroll-padding-bottom:calc(var(--bar-height) + 16px)}
+body{padding-bottom:var(--bar-height)}
+.selection-bar{position:fixed;inset:auto 0 0;z-index:9;background:white;box-shadow:0 -6px 24px #0b234313;border-top:1px solid #d3dfeb;padding-bottom:env(safe-area-inset-bottom)}
+.bar-body,.selection-info,.count-block,.total-row,.review-header,.review-bottom{display:flex;align-items:center;justify-content:space-between}
+.bar-body{gap:28px;min-height:88px;padding:12px 0}
+.selection-info{flex:1;gap:14px}.count-block{justify-content:flex-start;gap:14px}
+.count-block .ico{width:1.55rem;height:1.55rem;color:var(--blue)}
+.count-block b{font-size:1.08rem;letter-spacing:-.01em}
+.count-block p,.total-label,#lessonTotal{font-size:.9rem;color:var(--muted)}
+.amount-block{text-align:right;display:grid;grid-template-columns:auto auto;align-items:center;column-gap:14px}
+#total,#reviewTotal{font-size:1.72rem;font-weight:720;line-height:1.18;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+#fee-flag{grid-column:1/-1;font-size:.87rem;color:var(--blue);margin-top:2px}
+.action{background:var(--blue);border-radius:8px;font-size:1rem;padding:12px 22px;min-height:46px;color:white;font-weight:650;line-height:1.3}
+.action:enabled:hover{background:#083e97}.action:disabled{color:#4d6179;background:#e4ebf3;cursor:default}
+dialog{padding:0;border:0;border-radius:18px;color:var(--ink);width:min(550px,94vw);max-width:94vw;max-height:90vh;max-height:90dvh;box-shadow:0 16px 80px #05182a40}
+dialog[open]{display:flex;flex-direction:column}dialog::backdrop{background:#091c38a6}
+body:has(dialog[open]){overflow:hidden}
+.review-header,.review-bottom{gap:12px;flex:none;padding:18px 24px}
+.review-header{border-bottom:1px solid var(--rule)}
+.review-bottom{border-top:1px solid var(--rule)}
+.review-body{overflow:auto;overscroll-behavior:contain;padding:0 24px 20px}
+.close-btn{height:44px;width:44px;border-radius:50%;background:#f0f4f8;flex-shrink:0}
+.close-btn:hover{background:#e4eefa}.close-btn .ico{width:1.4rem;height:1.4rem}
+#lines{list-style:none;padding:0;margin:0}#lines li{border-bottom:1px solid var(--rule);padding:15px 0;display:grid;align-items:start;grid-template-columns:1fr auto;gap:3px 12px}
+#lines strong{letter-spacing:-.01em;font-size:1rem}
+#lines .description{font-size:.93rem;color:var(--muted);line-height:1.6}
+#lines .subtotal{font-size:1.06rem;font-weight:690;text-align:right;font-variant-numeric:tabular-nums}
+#lines .remove{color:var(--blue);font-size:.92rem;justify-self:end;padding:6px 0;min-height:36px}
+.remove:hover,#resetChoices:hover{text-decoration:underline;text-underline-offset:4px}
+#resetChoices{color:var(--blue);font-weight:570;padding:9px 0;min-height:44px}
+.total-row{flex:none;background:#f0f6ff;color:#113563;padding:12px 24px;gap:8px;border-bottom:1px solid var(--rule)}.fee-detail{font-size:.94rem;color:#124783;background:#eaf4ff;border-radius:7px;padding:10px 12px;margin:14px 0 12px}
+#reviewNote{line-height:1.55;margin-top:12px}
+@media(max-width:830px){
+ .amount-block{display:block}.bar-body{gap:16px}.count-block .ico{display:none}
+ .count-block b{font-size:1rem}.count-block p{font-size:.88rem}#total{display:block;font-size:1.48rem}
+ .bar-body .action{padding:10px 16px}
+}
+@media(max-width:680px){
+ .bar-body{gap:10px;padding:10px 0;min-height:78px}
+ .selection-info{flex-direction:column;align-items:flex-start;gap:4px}
+ .amount-block{display:flex;align-items:baseline;flex-wrap:wrap;column-gap:6px;row-gap:1px;text-align:left}
+ .total-label,.count-block b{font-size:.9rem}
+ .count-block p{display:none}#total{font-size:1.22rem}#fee-flag{flex-basis:100%;margin-top:0;font-size:.82rem}
+ .bar-body .action{font-size:.95rem;max-width:44%;padding:11px 10px}
+ .review-header,.review-bottom{padding:13px 17px}.total-row{padding:10px 17px}.review-body{padding:0 17px 15px}
+ .review-header .fine{margin-top:1px}.review-bottom .action{font-size:.95rem;padding:10px 15px}
+ #lines li{gap:3px 8px}#reviewTotal{font-size:1.48rem}
+}
+@media(max-width:389px){
+ .bar-body .action{font-size:.9rem;padding:9px 11px;max-width:39%}
+ .count-block b,.total-label{font-size:.875rem}#total{font-size:1.16rem}
+}
+@media print{
+ body{padding:0}.selection-bar,dialog[open]{display:none!important}
+}
+
+/* Each weekly slot is a separate, full-session choice. */
+.item{isolation:isolate;scroll-margin-top:16px}
+.picker{position:absolute;inset:0;z-index:1;cursor:pointer;border-radius:8px;transition:background-color .12s}
+.item:has(.choose:checked){background:var(--chosen);box-shadow:inset 4px 0 var(--accent);border-radius:8px}
+.program{--chosen:#f0fbf8}.program.training{--chosen:#f1f7ff}
+.choose{display:block;position:absolute;left:18px;top:34px;appearance:none;-webkit-appearance:none;background:white;width:23px;height:23px;cursor:pointer;border-radius:6px;margin:0;border:1.8px solid #8195ac}
+.choose:focus-visible{outline:3px solid #de811a;outline-offset:4px}
+.choose:checked{border-color:var(--accent);background:var(--accent)}
+.choose:checked::before{display:block;content:"";width:6px;height:12px;border:solid white;border-width:0 2.5px 2.5px 0;transform:translate(6px,1px) rotate(45deg)}
+@media(hover:hover){
+ .item:has(.picker:hover){background:var(--chosen)}
+ .picker:hover .choose{border-color:var(--accent)}
+}
+.item summary,.item .place a,.item .months{position:relative;z-index:2}
+.item .place a{width:fit-content;max-width:100%}
+.item .months{grid-column:1/-1}
+.item details[open] .months{background:#f3f7fc}
+.item .n{white-space:nowrap}
+.full-price{font-weight:700;color:var(--ink)}
+.full-price::before{content:" · ";color:#71829a;font-weight:400}
+.pick-guide{display:flex;align-items:flex-start;gap:7px;flex-wrap:wrap;line-height:1.5}
+.pick-guide span{flex:1}
+.pick-guide em{font-weight:600;font-style:normal;color:var(--ink)}
+@media screen{
+ .program .item{padding-left:58px;grid-template-columns:32% minmax(0,1fr) 195px}
+ .training .item{grid-template-columns:17% 22% minmax(0,1fr) 195px}
+ .item .when{min-width:0}
+ .item .time{font-size:.99rem}
+}
+@media screen and (max-width:1140px){
+ .program .item{padding-inline:49px 10px;gap:0 10px}
+ .choose{left:14px;top:31px}
+ .beginner .when{display:block;align-self:start}
+ .beginner .time{margin-top:4px}
+ .beginner .item{grid-template-columns:23% minmax(0,1fr) 180px}
+ .training .item{grid-template-columns:18% 23% minmax(0,1fr) 176px}
+ .item summary{gap:7px}
+ .item .time{font-size:.94rem}
+}
+@media screen and (max-width:960px){
+ .program .item{grid-template-columns:26% minmax(0,1fr) 168px;gap:9px 10px}
+ .training .item .place{grid-column:2/-1}
+ .item .n{font-size:.96rem}
+ .item .time{white-space:normal}
+}
+@media screen and (max-width:680px){
+ .program .item{padding:15px 8px 16px 42px;grid-template-columns:minmax(0,1fr) auto;gap:10px 6px}
+ .training .item .place{grid-column:1/-1}
+ .choose{left:9px;top:17px;width:22px;height:22px}
+ .item .n{font-size:.93rem}
+ .item summary{gap:3px}
+ .item .time{white-space:nowrap;font-size:.94rem}
+ .item .months{margin:0 0 0 -34px}
+ .item .activity{gap:3px 9px}
+ .item .place a{display:flex}
+ .pick-guide{font-size:.92rem;margin:6px 0 16px}
+}
+@media screen and (max-width:430px){
+ .program .item{padding-left:37px;padding-right:6px;column-gap:4px}
+ .choose{left:7px;top:17px}
+ .item .n{font-size:.9rem}
+ .item .range{font-size:.84rem}
+ .item .time{font-size:.9rem}
+ .item .months{margin-left:-31px}
+}
+@media screen and (max-width:385px){
+ .item .full-price{display:block;text-align:right;font-size:.96rem}
+ .item .full-price::before{content:none}
+ .item .range{font-size:.8rem;display:none}
+ .item summary{gap:2px}
+ .item .time{white-space:normal}
+ .program .item{padding-right:5px}
+}
+@media print{
+ .picker{display:none}.item:has(.choose:checked){box-shadow:none}
+ .item:has(.choose:checked) .weekday:before{content:"✓ ";color:var(--ink)}
+ .full-price{font-size:.9rem}.pick-guide{display:none}
+}
+/* The locked program remains browsable, including dates and map links. */
+.group-lock{display:flex;align-items:center;gap:10px;padding:12px 18px;margin:5px 0 0;background:#f4f7fb;border-radius:8px;color:#344d6a;font-size:.94rem}
+.group-lock .ico{font-size:1.12rem;color:#435e80}
+.group-lock p{flex:1}
+.switch-group,#keepGroup{min-height:40px;padding:8px 13px;font-size:.94rem;font-weight:620;color:var(--blue);border-radius:7px}
+.switch-group{flex:none;background:white;border:1px solid #b8cce6}
+.switch-group:hover,#keepGroup:hover{background:#e7effa}
+.locked .picker,.locked .choose{cursor:not-allowed}
+.locked .choose:disabled{opacity:1;background:#e8eef4;border:1px solid #b1bfce}
+.locked .choose:disabled:before{content:"";position:absolute;top:50%;left:25%;width:50%;height:2px;transform:translateY(-50%);background:#687d96;border-radius:2px}
+.locked .item:has(.picker:hover){background:transparent}
+.locked .weekday,.locked .time,.locked .city,.locked .activity strong{color:#53677f}
+#changeGroup{padding:26px;width:min(460px,92vw);gap:14px}
+#switchTitle{font-size:1.35rem;line-height:1.3}
+#switchNote{color:var(--muted)}
+.switch-actions{display:flex;align-items:center;justify-content:flex-end;gap:10px;margin-top:5px}
+.switch-actions .action{font-size:.95rem;padding-inline:16px}
+@media(max-width:680px){
+ .group-lock{display:grid;grid-template-columns:auto minmax(0,1fr);align-items:start;padding:12px;gap:9px;font-size:.91rem}
+ .group-lock .ico{margin-top:2px}.switch-group{grid-column:2;justify-self:start}
+ #changeGroup{padding:20px}
+ .switch-actions{justify-content:space-between;gap:6px}
+ .switch-actions button{font-size:.9rem;padding-inline:8px;flex:1}
+}
+@media print{.group-lock,#changeGroup[open]{display:none!important}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" aria-hidden="true" style="position:absolute" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<symbol id="close-mark" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+<symbol id="lock" viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3M12 14v3"/></symbol>
+<symbol id="cal" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M7 3v4m10-4v4M7 14h2m3 0h2m3 0h.1M7 17.5h2m3 0h2"/></symbol>
+<symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 5.5-8 12-8 12s-8-6.5-8-12a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.7"/></symbol>
+<symbol id="down" viewBox="0 0 24 24"><path d="m5.5 9 6.5 6.5L18.5 9"/></symbol>
+<symbol id="print-icon" viewBox="0 0 24 24"><path d="M6 8V3h12v5M6 17H3V8h18v9h-3m-12-3h12v7H6Zm10-3h1"/></symbol>
+<symbol id="roller" viewBox="0 0 24 24"><path d="M4 3h6l1 5 4 2 4 .5q3 .5 2 4H3L4 3Zm0 4h6m-2 3h4"/><circle cx="5" cy="19" r="2.2"/><circle cx="12" cy="19" r="2.2"/><circle cx="19" cy="19" r="2.2"/></symbol>
+<symbol id="ice" viewBox="0 0 24 24"><path d="M4 3h6l1 5 4 2 4 .5q3 .5 2 4H3L4 3Zm0 4h6m-2 3h4M6 15v5m10-5v5M2 20h17q3 0 3-2"/></symbol>
+</defs></svg>
+<header class="bar">
+ <a class="brand" href="https://westgreeninternational.com/" rel="home">
+  <img class="brand-mark" src="../wp-content/uploads/2025/01/logo.svg" alt="" width="827" height="792">
+  <span class="name" lang="en-US">BAY AREA AND SILICON VALLEY SPEED SKATING CLUB</span>
+ </a>
+ <nav class="club-links" lang="en" aria-label="Club navigation">
+  <a href="https://westgreeninternational.com/about/" target="_blank" rel="noopener noreferrer">About</a>
+  <a href="https://westgreeninternational.com/programs/" target="_blank" rel="noopener noreferrer">Programs</a>
+  <a href="https://westgreeninternational.com/class-schedule/" target="_blank" rel="noopener noreferrer">Schedule</a>
+  <a class="trial" href="https://westgreeninternational.com/contact/" target="_blank" rel="noopener noreferrer">Free Trial</a>
+ </nav>
+ <nav class="club-links" lang="zh-Hans" aria-label="俱乐部导航">
+  <a href="https://westgreeninternational.com/zh/about/" target="_blank" rel="noopener noreferrer">关于我们</a>
+  <a href="https://westgreeninternational.com/zh/programs/" target="_blank" rel="noopener noreferrer">培训项目</a>
+  <a href="https://westgreeninternational.com/zh/class-schedule/" target="_blank" rel="noopener noreferrer">课程表</a>
+  <a class="trial" href="https://westgreeninternational.com/zh/contact/" target="_blank" rel="noopener noreferrer">免费试训</a>
+ </nav>
+</header>
+<div class="hero">
+ <svg class="track" preserveAspectRatio="none" viewBox="0 0 800 200" fill="none" aria-hidden="true">
+ <defs><linearGradient id="lane"><stop stop-color="#13335b" stop-opacity="0"/><stop offset=".54" stop-color="#225399"/><stop offset="1" stop-color="#2973e5"/></linearGradient>
+ <path id="turn" d="M-45 230 395 145 C665 93 553 -24 246 -35"/></defs>
+ <g transform="translate(230 0)" stroke="url(#lane)" stroke-width="27"><use href="#turn"/><use href="#turn" x="-77"/><use href="#turn" x="-154"/><use href="#turn" x="-231"/></g>
+ <g stroke-width="2" stroke="#5394e5" opacity=".6"><use href="#turn" x="192"/><use href="#turn" x="115"/><use href="#turn" x="38"/><use href="#turn" x="-39"/></g>
+ <use href="#turn" x="194" stroke="#63f3dc" stroke-width="5" stroke-dasharray="218 1500" stroke-dashoffset="-365"/>
+ <use href="#turn" x="40" stroke="#f1fbff" stroke-width="3.5" stroke-dasharray="94 1500" stroke-dashoffset="-579"/>
+ </svg>
+ <div class="frame">
+  <div class="titleline"><h1><span lang="zh-Hans">2027 春季选课</span><span lang="en">Spring 2027 enrollment</span></h1><span class="tag"><span lang="zh-Hans">暂定</span><span lang="en">Draft</span></span></div>
+  <div class="date"><svg class="ico" aria-hidden="true"><use href="#cal"/></svg><span lang="zh-Hans">1 月 15 日至 6 月 15 日</span><span lang="en">January 15 – June 15</span><i class="divider"></i><span class="tz"><span lang="zh-Hans">太平洋时间</span><span lang="en">Pacific time</span></span></div>
+ </div>
+</div>
+<main class="frame">
+ <section aria-labelledby="weekly">
+  <div class="controls">
+   <h2 id="weekly"><span lang="zh-Hans">课程与学费</span><span lang="en">Classes &amp; tuition</span></h2>
+   <div class="filters" role="group" aria-label="课程筛选 / Filter classes">
+    <button data-filter="all" aria-pressed="true"><span lang="zh-Hans">全部</span><span lang="en">All</span></button>
+    <button data-filter="beginner" aria-pressed="false"><span lang="zh-Hans">轮滑初级班</span><span lang="en">Beginner roller</span></button>
+    <button data-filter="training" aria-pressed="false"><span lang="zh-Hans">冰上与陆地训练</span><span lang="en">Ice &amp; dryland</span></button>
+   </div>
+   <div class="tools"><button id="print" aria-label="打印全部课表" title="打印全部课表"><svg class="ico" aria-hidden="true"><use href="#print-icon"/></svg></button>
+ <div class="langs" role="group" aria-label="Language / 语言"><button data-lang="zh-Hans" aria-pressed="true">中文</button><button data-lang="en" aria-pressed="false">English</button></div></div>
+  </div>
+  <p class="note pick-guide" id="pick-guide"><span lang="zh-Hans"><em>每位学员限选一组，组内可多选。</em> 每门课包含全季所有上课日期。点击课次查看日期，学费暂未扣除停课日。</span><span lang="en"><em>Select one or more weekly classes in a single category.</em> Each choice covers the full session. Tap a class count for dates. Breaks may change the total.</span></p>
+  <noscript>请在浏览器中启用 JavaScript 以选课。 Open in a browser with JavaScript enabled to select classes.</noscript>
+  <div id="schedule">
+   <section class="program beginner" aria-labelledby="title-beginner" data-program="beginner" data-currency="USD">
+    <div class="program-heading">
+     <h3 id="title-beginner"><svg class="ico" aria-hidden="true"><use href="#roller"/></svg><span><span lang="zh-Hans">轮滑初级班</span><span lang="en">Beginner roller skating</span></span></h3>
+     <p class="tuition"><data value="35">$35</data> <span lang="zh-Hans">每节</span><span lang="en">per class</span></p>
+    </div>
+    <div class="group-lock" hidden>
+     <svg class="ico" aria-hidden="true"><use href="#lock"/></svg>
+     <p id="why-beginner"><span lang="zh-Hans">已选冰上与陆地训练。切换至轮滑初级班需先清空已选课程。</span><span lang="en">Your current category is Ice &amp; dryland. Switch categories to choose beginner classes.</span></p>
+     <button type="button" class="switch-group" aria-describedby="why-beginner" aria-haspopup="dialog"><span lang="zh-Hans">切换课程组</span><span lang="en">Switch category</span></button>
+    </div>
+    <article class="item" id="palo-alto-sat" data-tags="roller beginner" data-activity="roller" data-admission="na">
+ <label class="picker"><input type="checkbox" disabled name="weeklyClass" class="choose" id="pick-palo-alto-sat" value="palo-alto-sat" autocomplete="off"></label>
+ <div class="when"><p class="weekday"><span lang="zh-Hans">周六</span><span lang="en">Saturday</span></p><p class="time"><span lang="zh-Hans">12:00–13:00</span><span lang="en">12:00–1:00 PM</span></p></div>
+ <div class="place"><p class="city">Palo Alto<span class="kids"><span lang="zh-Hans">儿童班</span><span lang="en">Kids</span></span></p><a href="https://www.google.com/maps/search/?api=1&amp;query=Paly+Rd+Parking%2C+Palo+Alto%2C+CA+94301" target="_blank" rel="noopener noreferrer"><svg class="ico" aria-hidden="true"><use href="#pin"/></svg>Paly Rd Parking, Palo Alto, CA 94301</a></div>
+ <details><summary><span><span class="n"><span lang="zh-Hans">22 节课</span><span lang="en">22 classes</span><span class="full-price"></span></span><span class="range"><span lang="zh-Hans">1月16日–6月12日</span><span lang="en">Jan 16 – Jun 12</span></span></span><svg class="ico" aria-hidden="true"><use href="#down"/></svg></summary>
+ <div class="months"><div class="month"><b><span lang="zh-Hans">1 月</span><span lang="en">January</span></b><time datetime="2027-01-16">16</time> &nbsp;<time datetime="2027-01-23">23</time> &nbsp;<time datetime="2027-01-30">30</time></div><div class="month"><b><span lang="zh-Hans">2 月</span><span lang="en">February</span></b><time datetime="2027-02-06">6</time> &nbsp;<time datetime="2027-02-13">13</time> &nbsp;<time datetime="2027-02-20">20</time> &nbsp;<time datetime="2027-02-27">27</time></div><div class="month"><b><span lang="zh-Hans">3 月</span><span lang="en">March</span></b><time datetime="2027-03-06">6</time> &nbsp;<time datetime="2027-03-13">13</time> &nbsp;<time datetime="2027-03-20">20</time> &nbsp;<time datetime="2027-03-27">27</time></div><div class="month"><b><span lang="zh-Hans">4 月</span><span lang="en">April</span></b><time datetime="2027-04-03">3</time> &nbsp;<time datetime="2027-04-10">10</time> &nbsp;<time datetime="2027-04-17">17</time> &nbsp;<time datetime="2027-04-24">24</time></div><div class="month"><b><span lang="zh-Hans">5 月</span><span lang="en">May</span></b><time datetime="2027-05-01">1</time> &nbsp;<time datetime="2027-05-08">8</time> &nbsp;<time datetime="2027-05-15">15</time> &nbsp;<time datetime="2027-05-22">22</time> &nbsp;<time datetime="2027-05-29">29</time></div><div class="month"><b><span lang="zh-Hans">6 月</span><span lang="en">June</span></b><time datetime="2027-06-05">5</time> &nbsp;<time datetime="2027-06-12">12</time></div></div></details>
+</article>
+<article class="item" id="moraga-sat" data-tags="roller beginner" data-activity="roller" data-admission="na">
+ <label class="picker"><input type="checkbox" disabled name="weeklyClass" class="choose" id="pick-moraga-sat" value="moraga-sat" autocomplete="off"></label>
+ <div class="when"><p class="weekday"><span lang="zh-Hans">周六</span><span lang="en">Saturday</span></p><p class="time"><span lang="zh-Hans">14:30–15:30</span><span lang="en">2:30–3:30 PM</span></p></div>
+ <div class="place"><p class="city">Moraga<span class="kids"><span lang="zh-Hans">儿童班</span><span lang="en">Kids</span></span></p><a href="https://www.google.com/maps/search/?api=1&amp;query=1233+Camino+Pablo%2C+Moraga%2C+CA+94556" target="_blank" rel="noopener noreferrer"><svg class="ico" aria-hidden="true"><use href="#pin"/></svg>1233 Camino Pablo, Moraga, CA 94556</a></div>
+ <details><summary><span><span class="n"><span lang="zh-Hans">22 节课</span><span lang="en">22 classes</span><span class="full-price"></span></span><span class="range"><span lang="zh-Hans">1月16日–6月12日</span><span lang="en">Jan 16 – Jun 12</span></span></span><svg class="ico" aria-hidden="true"><use href="#down"/></svg></summary>
+ <div class="months"><div class="month"><b><span lang="zh-Hans">1 月</span><span lang="en">January</span></b><time datetime="2027-01-16">16</time> &nbsp;<time datetime="2027-01-23">23</time> &nbsp;<time datetime="2027-01-30">30</time></div><div class="month"><b><span lang="zh-Hans">2 月</span><span lang="en">February</span></b><time datetime="2027-02-06">6</time> &nbsp;<time datetime="2027-02-13">13</time> &nbsp;<time datetime="2027-02-20">20</time> &nbsp;<time datetime="2027-02-27">27</time></div><div class="month"><b><span lang="zh-Hans">3 月</span><span lang="en">March</span></b><time datetime="2027-03-06">6</time> &nbsp;<time datetime="2027-03-13">13</time> &nbsp;<time datetime="2027-03-20">20</time> &nbsp;<time datetime="2027-03-27">27</time></div><div class="month"><b><span lang="zh-Hans">4 月</span><span lang="en">April</span></b><time datetime="2027-04-03">3</time> &nbsp;<time datetime="2027-04-10">10</time> &nbsp;<time datetime="2027-04-17">17</time> &nbsp;<time datetime="2027-04-24">24</time></div><div class="month"><b><span lang="zh-Hans">5 月</span><span lang="en">May</span></b><time datetime="2027-05-01">1</time> &nbsp;<time datetime="2027-05-08">8</time> &nbsp;<time datetime="2027-05-15">15</time> &nbsp;<time datetime="2027-05-22">22</time> &nbsp;<time datetime="2027-05-29">29</time></div><div class="month"><b><span lang="zh-Hans">6 月</span><span lang="en">June</span></b><time datetime="2027-06-05">5</time> &nbsp;<time datetime="2027-06-12">12</time></div></div></details>
+</article>
+<article class="item" id="santa-clara-st-sun" data-tags="roller beginner" data-activity="roller" data-admission="na">
+ <label class="picker"><input type="checkbox" disabled name="weeklyClass" class="choose" id="pick-santa-clara-st-sun" value="santa-clara-st-sun" autocomplete="off"></label>
+ <div class="when"><p class="weekday"><span lang="zh-Hans">周日</span><span lang="en">Sunday</span></p><p class="time"><span lang="zh-Hans">16:00–17:00</span><span lang="en">4:00–5:00 PM</span></p></div>
+ <div class="place"><p class="city">San Jose</p><a href="https://www.google.com/maps/search/?api=1&amp;query=345+W+Santa+Clara+St%2C+San+Jose%2C+CA+95110" target="_blank" rel="noopener noreferrer"><svg class="ico" aria-hidden="true"><use href="#pin"/></svg>345 W Santa Clara St, San Jose, CA 95110</a></div>
+ <details><summary><span><span class="n"><span lang="zh-Hans">22 节课</span><span lang="en">22 classes</span><span class="full-price"></span></span><span class="range"><span lang="zh-Hans">1月17日–6月13日</span><span lang="en">Jan 17 – Jun 13</span></span></span><svg class="ico" aria-hidden="true"><use href="#down"/></svg></summary>
+ <div class="months"><div class="month"><b><span lang="zh-Hans">1 月</span><span lang="en">January</span></b><time datetime="2027-01-17">17</time> &nbsp;<time datetime="2027-01-24">24</time> &nbsp;<time datetime="2027-01-31">31</time></div><div class="month"><b><span lang="zh-Hans">2 月</span><span lang="en">February</span></b><time datetime="2027-02-07">7</time> &nbsp;<time datetime="2027-02-14">14</time> &nbsp;<time datetime="2027-02-21">21</time> &nbsp;<time datetime="2027-02-28">28</time></div><div class="month"><b><span lang="zh-Hans">3 月</span><span lang="en">March</span></b><time datetime="2027-03-07">7</time> &nbsp;<time datetime="2027-03-14">14</time> &nbsp;<time datetime="2027-03-21">21</time> &nbsp;<time datetime="2027-03-28">28</time></div><div class="month"><b><span lang="zh-Hans">4 月</span><span lang="en">April</span></b><time datetime="2027-04-04">4</time> &nbsp;<time datetime="2027-04-11">11</time> &nbsp;<time datetime="2027-04-18">18</time> &nbsp;<time datetime="2027-04-25">25</time></div><div class="month"><b><span lang="zh-Hans">5 月</span><span lang="en">May</span></b><time datetime="2027-05-02">2</time> &nbsp;<time datetime="2027-05-09">9</time> &nbsp;<time datetime="2027-05-16">16</time> &nbsp;<time datetime="2027-05-23">23</time> &nbsp;<time datetime="2027-05-30">30</time></div><div class="month"><b><span lang="zh-Hans">6 月</span><span lang="en">June</span></b><time datetime="2027-06-06">6</time> &nbsp;<time datetime="2027-06-13">13</time></div></div></details>
+</article>
+   </section>
+   <section class="program training" aria-labelledby="title-training" data-program="training" data-currency="USD">
+    <div class="program-heading">
+     <h3 id="title-training"><svg class="ico" aria-hidden="true"><use href="#ice"/></svg><span><span lang="zh-Hans">冰上与陆地训练</span><span lang="en">Ice &amp; dryland training</span></span></h3>
+     <p class="tuition"><data value="50">$50</data> <span lang="zh-Hans">每节</span><span lang="en">per class</span></p>
+    </div>
+    <div class="group-lock" hidden>
+     <svg class="ico" aria-hidden="true"><use href="#lock"/></svg>
+     <p id="why-training"><span lang="zh-Hans">已选轮滑初级班。切换至冰上与陆地训练需先清空已选课程。</span><span lang="en">Your current category is Beginner roller. Switch categories to choose ice or dryland classes.</span></p>
+     <button type="button" class="switch-group" aria-describedby="why-training" aria-haspopup="dialog"><span lang="zh-Hans">切换课程组</span><span lang="en">Switch category</span></button>
+    </div>
+    <article class="item" id="lynbrook-wed" data-tags="training" data-activity="dryland" data-admission="na">
+ <label class="picker"><input type="checkbox" disabled name="weeklyClass" class="choose" id="pick-lynbrook-wed" value="lynbrook-wed" autocomplete="off"></label>
+ <div class="when"><p class="weekday"><span lang="zh-Hans">周三</span><span lang="en">Wednesday</span></p><p class="time"><span lang="zh-Hans">17:00–18:30</span><span lang="en">5:00–6:30 PM</span></p></div>
+ <div class="activity"><strong><span lang="zh-Hans">陆地体能训练</span><span lang="en">Dryland physical training</span></strong><span class="condition"><span lang="zh-Hans">儿童高级班</span><span lang="en">For advanced kids</span></span></div>
+ <div class="place"><p class="city">San Jose<span class="venue"><span class="sep"> · </span>Lynbrook High School</span></p><a href="https://www.google.com/maps/search/?api=1&amp;query=1280+Johnson+Ave%2C+San+Jose%2C+CA+95129" target="_blank" rel="noopener noreferrer"><svg class="ico" aria-hidden="true"><use href="#pin"/></svg>1280 Johnson Ave, San Jose, CA 95129</a></div>
+ <details><summary><span><span class="n"><span lang="zh-Hans">21 节课</span><span lang="en">21 classes</span><span class="full-price"></span></span><span class="range"><span lang="zh-Hans">1月20日–6月9日</span><span lang="en">Jan 20 – Jun 9</span></span></span><svg class="ico" aria-hidden="true"><use href="#down"/></svg></summary>
+ <div class="months"><div class="month"><b><span lang="zh-Hans">1 月</span><span lang="en">January</span></b><time datetime="2027-01-20">20</time> &nbsp;<time datetime="2027-01-27">27</time></div><div class="month"><b><span lang="zh-Hans">2 月</span><span lang="en">February</span></b><time datetime="2027-02-03">3</time> &nbsp;<time datetime="2027-02-10">10</time> &nbsp;<time datetime="2027-02-17">17</time> &nbsp;<time datetime="2027-02-24">24</time></div><div class="month"><b><span lang="zh-Hans">3 月</span><span lang="en">March</span></b><time datetime="2027-03-03">3</time> &nbsp;<time datetime="2027-03-10">10</time> &nbsp;<time datetime="2027-03-17">17</time> &nbsp;<time datetime="2027-03-24">24</time> &nbsp;<time datetime="2027-03-31">31</time></div><div class="month"><b><span lang="zh-Hans">4 月</span><span lang="en">April</span></b><time datetime="2027-04-07">7</time> &nbsp;<time datetime="2027-04-14">14</time> &nbsp;<time datetime="2027-04-21">21</time> &nbsp;<time datetime="2027-04-28">28</time></div><div class="month"><b><span lang="zh-Hans">5 月</span><span lang="en">May</span></b><time datetime="2027-05-05">5</time> &nbsp;<time datetime="2027-05-12">12</time> &nbsp;<time datetime="2027-05-19">19</time> &nbsp;<time datetime="2027-05-26">26</time></div><div class="month"><b><span lang="zh-Hans">6 月</span><span lang="en">June</span></b><time datetime="2027-06-02">2</time> &nbsp;<time datetime="2027-06-09">9</time></div></div></details>
+</article>
+<article class="item" id="oakland-sat" data-tags="training" data-activity="ice" data-admission="separate">
+ <label class="picker"><input type="checkbox" disabled name="weeklyClass" class="choose" id="pick-oakland-sat" value="oakland-sat" autocomplete="off"></label>
+ <div class="when"><p class="weekday"><span lang="zh-Hans">周六</span><span lang="en">Saturday</span></p><p class="time"><span lang="zh-Hans">16:30–19:00</span><span lang="en">4:30–7:00 PM</span></p></div>
+ <div class="activity"><strong><span lang="zh-Hans">冰上滑冰课</span><span lang="en">Ice skating</span></strong><span class="condition"><span lang="zh-Hans">冰场门票另付</span><span lang="en">Rink admission is extra</span></span></div>
+ <div class="place"><p class="city">Oakland<span class="venue"><span class="sep"> · </span>Oakland Ice Center</span></p><a href="https://www.google.com/maps/search/?api=1&amp;query=519+18th+St%2C+Oakland%2C+CA+94612" target="_blank" rel="noopener noreferrer"><svg class="ico" aria-hidden="true"><use href="#pin"/></svg>519 18th St, Oakland, CA 94612</a></div>
+ <details><summary><span><span class="n"><span lang="zh-Hans">22 节课</span><span lang="en">22 classes</span><span class="full-price"></span></span><span class="range"><span lang="zh-Hans">1月16日–6月12日</span><span lang="en">Jan 16 – Jun 12</span></span></span><svg class="ico" aria-hidden="true"><use href="#down"/></svg></summary>
+ <div class="months"><div class="month"><b><span lang="zh-Hans">1 月</span><span lang="en">January</span></b><time datetime="2027-01-16">16</time> &nbsp;<time datetime="2027-01-23">23</time> &nbsp;<time datetime="2027-01-30">30</time></div><div class="month"><b><span lang="zh-Hans">2 月</span><span lang="en">February</span></b><time datetime="2027-02-06">6</time> &nbsp;<time datetime="2027-02-13">13</time> &nbsp;<time datetime="2027-02-20">20</time> &nbsp;<time datetime="2027-02-27">27</time></div><div class="month"><b><span lang="zh-Hans">3 月</span><span lang="en">March</span></b><time datetime="2027-03-06">6</time> &nbsp;<time datetime="2027-03-13">13</time> &nbsp;<time datetime="2027-03-20">20</time> &nbsp;<time datetime="2027-03-27">27</time></div><div class="month"><b><span lang="zh-Hans">4 月</span><span lang="en">April</span></b><time datetime="2027-04-03">3</time> &nbsp;<time datetime="2027-04-10">10</time> &nbsp;<time datetime="2027-04-17">17</time> &nbsp;<time datetime="2027-04-24">24</time></div><div class="month"><b><span lang="zh-Hans">5 月</span><span lang="en">May</span></b><time datetime="2027-05-01">1</time> &nbsp;<time datetime="2027-05-08">8</time> &nbsp;<time datetime="2027-05-15">15</time> &nbsp;<time datetime="2027-05-22">22</time> &nbsp;<time datetime="2027-05-29">29</time></div><div class="month"><b><span lang="zh-Hans">6 月</span><span lang="en">June</span></b><time datetime="2027-06-05">5</time> &nbsp;<time datetime="2027-06-12">12</time></div></div></details>
+</article>
+<article class="item" id="sharks-sun" data-tags="training" data-activity="ice" data-admission="separate">
+ <label class="picker"><input type="checkbox" disabled name="weeklyClass" class="choose" id="pick-sharks-sun" value="sharks-sun" autocomplete="off"></label>
+ <div class="when"><p class="weekday"><span lang="zh-Hans">周日</span><span lang="en">Sunday</span></p><p class="time"><span lang="zh-Hans">10:00–13:00</span><span lang="en">10:00 AM–1:00 PM</span></p></div>
+ <div class="activity"><strong><span lang="zh-Hans">冰上滑冰课</span><span lang="en">Ice skating</span></strong><span class="condition"><span lang="zh-Hans">冰场门票另付</span><span lang="en">Rink admission is extra</span></span></div>
+ <div class="place"><p class="city">San Jose<span class="venue"><span class="sep"> · </span>Sharks Ice at San Jose</span></p><a href="https://www.google.com/maps/search/?api=1&amp;query=1500+S+10th+St%2C+San+Jose%2C+CA+95112" target="_blank" rel="noopener noreferrer"><svg class="ico" aria-hidden="true"><use href="#pin"/></svg>1500 S 10th St, San Jose, CA 95112</a></div>
+ <details><summary><span><span class="n"><span lang="zh-Hans">22 节课</span><span lang="en">22 classes</span><span class="full-price"></span></span><span class="range"><span lang="zh-Hans">1月17日–6月13日</span><span lang="en">Jan 17 – Jun 13</span></span></span><svg class="ico" aria-hidden="true"><use href="#down"/></svg></summary>
+ <div class="months"><div class="month"><b><span lang="zh-Hans">1 月</span><span lang="en">January</span></b><time datetime="2027-01-17">17</time> &nbsp;<time datetime="2027-01-24">24</time> &nbsp;<time datetime="2027-01-31">31</time></div><div class="month"><b><span lang="zh-Hans">2 月</span><span lang="en">February</span></b><time datetime="2027-02-07">7</time> &nbsp;<time datetime="2027-02-14">14</time> &nbsp;<time datetime="2027-02-21">21</time> &nbsp;<time datetime="2027-02-28">28</time></div><div class="month"><b><span lang="zh-Hans">3 月</span><span lang="en">March</span></b><time datetime="2027-03-07">7</time> &nbsp;<time datetime="2027-03-14">14</time> &nbsp;<time datetime="2027-03-21">21</time> &nbsp;<time datetime="2027-03-28">28</time></div><div class="month"><b><span lang="zh-Hans">4 月</span><span lang="en">April</span></b><time datetime="2027-04-04">4</time> &nbsp;<time datetime="2027-04-11">11</time> &nbsp;<time datetime="2027-04-18">18</time> &nbsp;<time datetime="2027-04-25">25</time></div><div class="month"><b><span lang="zh-Hans">5 月</span><span lang="en">May</span></b><time datetime="2027-05-02">2</time> &nbsp;<time datetime="2027-05-09">9</time> &nbsp;<time datetime="2027-05-16">16</time> &nbsp;<time datetime="2027-05-23">23</time> &nbsp;<time datetime="2027-05-30">30</time></div><div class="month"><b><span lang="zh-Hans">6 月</span><span lang="en">June</span></b><time datetime="2027-06-06">6</time> &nbsp;<time datetime="2027-06-13">13</time></div></div></details>
+</article>
+   </section>
+  </div>
+ </section>
+ <section class="winter" aria-labelledby="lodge">
+  <div>
+   <div class="legend"><svg class="ico" aria-hidden="true"><use href="#ice"/></svg><span lang="zh-Hans">冰上预约课</span><span lang="en">Ice skating by appointment</span></div>
+   <h2 id="lodge">Winter Lodge · Palo Alto</h2>
+   <p class="winterplace"><a target="_blank" rel="noopener noreferrer" href="https://www.google.com/maps/search/?api=1&amp;query=Winter+Lodge+3009+Middlefield+Road+Palo+Alto+CA+94306"><svg class="ico" aria-hidden="true"><use href="#pin"/></svg>3009 Middlefield Road, Palo Alto, CA 94306</a></p>
+   <p class="slot"><span lang="zh-Hans">私教可约时间 · 周三、周四 15:00–17:00</span><span lang="en">Private lessons · Wed &amp; Thu, 3:00–5:00 PM</span></p>
+   <p class="fine"><span lang="zh-Hans">Winter Lodge 需单独预约，不计入上方选课学费。团体课时间待确认。</span><span lang="en">Book Winter Lodge separately. These lessons are excluded from the estimate. Group times are pending.</span></p>
+   <p class="fine"><span lang="zh-Hans">本季公众滑冰开放至 4 月 11 日。<a href="https://winterlodge.com/public-skating/" target="_blank" rel="noopener noreferrer">查看冰场日历</a></span><span lang="en">Public skating ends April 11. <a href="https://winterlodge.com/public-skating/" target="_blank" rel="noopener noreferrer">Check rink hours</a></span></p>
+  </div>
+  <div class="fees">
+   <p><span><span lang="zh-Hans">私教课</span><span lang="en">Private</span></span><span><strong>$100</strong><span class="unit"><span lang="zh-Hans">每人每次</span><span lang="en">per person, per lesson</span></span></span></p>
+   <p><span><span lang="zh-Hans">团体课</span><span lang="en">Group</span></span><span><strong>$50</strong><span class="unit"><span lang="zh-Hans">每人每次</span><span lang="en">per person, per lesson</span></span></span></p>
+   <div class="fine"><span lang="zh-Hans">以上价格仅适用于 Winter Lodge，冰场门票另付。</span><span lang="en">These rates apply only at Winter Lodge. Rink admission is extra for both lesson types.</span></div>
+  </div>
+ </section>
+ <footer>Silicon Valley Speedskating &nbsp;·&nbsp; <span lang="zh-Hans">2027 年春季</span><span lang="en">Spring 2027</span></footer>
+</main>
+<section class="selection-bar" aria-label="已选课程 / Selected classes" id="cart">
+ <div class="frame bar-body">
+  <div class="selection-info" role="status" aria-live="polite" aria-atomic="true">
+   <div class="count-block">
+    <svg class="ico" aria-hidden="true"><use href="#cal"/></svg>
+    <div><b id="selectedCount"></b><p id="selectedDetail"></p></div>
+   </div>
+   <div class="amount-block">
+    <div class="total-label"><span lang="zh-Hans">预计学费</span><span lang="en">Estimated tuition</span></div>
+    <strong id="total">$0</strong>
+    <span id="fee-flag" hidden><span lang="zh-Hans">冰场门票另付</span><span lang="en">Rink fees extra</span></span>
+   </div>
+  </div>
+  <button type="button" class="action" id="review" aria-haspopup="dialog" disabled><span lang="zh-Hans">查看已选</span><span lang="en">Review classes</span></button>
+ </div>
+</section>
+<dialog id="changeGroup" aria-labelledby="switchTitle" aria-describedby="switchNote">
+ <h2 id="switchTitle"></h2>
+ <p id="switchNote"></p>
+ <div class="switch-actions">
+  <button type="button" id="keepGroup" autofocus><span lang="zh-Hans">保留原选择</span><span lang="en">Keep selection</span></button>
+  <button type="button" class="action" id="confirmGroup"><span lang="zh-Hans">清空并切换</span><span lang="en">Clear &amp; switch</span></button>
+ </div>
+</dialog>
+<dialog id="reviewPanel" aria-labelledby="reviewTitle" aria-describedby="reviewNote">
+ <div class="review-header">
+  <div><h2 id="reviewTitle"><span lang="zh-Hans">已选课程</span><span lang="en">Your classes</span></h2>
+   <p class="fine"><span lang="zh-Hans">2027 年春季 · 每位学员</span><span lang="en">Spring 2027 · One student</span></p>
+  </div>
+  <button class="close-btn" id="closeReview" type="button" autofocus><svg class="ico" aria-hidden="true"><use href="#close-mark"/></svg></button>
+ </div>
+  <div class="total-row"><div><b><span lang="zh-Hans">预计学费</span><span lang="en">Estimated tuition</span></b><p id="lessonTotal"></p></div><strong id="reviewTotal"></strong></div>
+ <div class="review-body">
+  <ul id="lines"></ul>
+  <p class="fee-detail" id="feeDetail" hidden></p>
+  <p id="reviewNote" class="fine"><span lang="zh-Hans">本页仅供预览，不会提交报名或收款。学费暂未扣除停课日。</span><span lang="en">This preview does not submit registration or collect payment. Tuition may change once breaks are confirmed.</span></p>
+ </div>
+ <div class="review-bottom">
+  <button type="button" id="resetChoices"><span lang="zh-Hans">清空选择</span><span lang="en">Clear all</span></button>
+  <button type="button" class="action" id="edit"><span lang="zh-Hans">返回选课</span><span lang="en">Back to classes</span></button>
+ </div>
+</dialog>
+
+<script>
+/* Selections are local to this page. Each checkbox represents all weekly dates for one student. */
+const all = selector => Array.from(document.querySelectorAll(selector));
+const byId = id => document.getElementById(id);
+const reviewPanel = byId('reviewPanel');
+const reviewButton = byId('review');
+const money = n => '$' + n.toLocaleString('en-US');
+const isChinese = () => document.documentElement.lang === 'zh-Hans';
+const textFor = (zh,en) => isChinese() ? zh : en;
+const localized = (row,css) => row.querySelector(css+' [lang="'+document.documentElement.lang+'"]').textContent.trim();
+const choices = all('#schedule .item').map(row => {
+ const input = row.querySelector('.choose');
+ const group = row.closest('.program');
+ const rate = Number(group.querySelector('data').value);
+ const dates = Array.from(row.querySelectorAll('time[datetime]'), node=>node.dateTime);
+ const price = dates.length * rate;
+ const city = row.querySelector('.city').firstChild.textContent.trim();
+ const rink = row.dataset.admission === 'separate';
+ const entry = {row, input, rate, dates, price, city, rink, group, id:row.id};
+ row.querySelector('.full-price').textContent=money(price);
+ input.addEventListener('change', () => {
+  const y=input.getBoundingClientRect().top;
+  if(input.checked && choices.some(other=>other.input.checked && other.group!==group)) input.checked=false;
+  refresh();
+  // Keep the clicked row in place if the other group's notice changes height.
+  const dy=input.getBoundingClientRect().top-y;
+  if(dy && y>0 && y<window.innerHeight) window.scrollBy(0,dy);
+ });
+ return entry;
+});
+function title(entry){
+ const type = entry.row.dataset.activity;
+ const lesson = type === 'roller' ? textFor('轮滑初级班','Beginner roller') :
+     type === 'ice' ? textFor('冰上滑冰','Ice skating') : textFor('陆地体能训练','Dryland training');
+ return entry.city+' · '+lesson;
+}
+function slot(entry){
+ return localized(entry.row,'.weekday')+' '+localized(entry.row,'.time');
+}
+function countLabel(count) {
+ return textFor(count+' 节课',count+(count===1?' lesson':' lessons'));
+}
+function updateLabels(){
+ for(const entry of choices){
+  const desc=title(entry)+' · '+slot(entry);
+  entry.input.setAttribute('aria-label',textFor('选择 ','Select ')+desc+' · '+countLabel(entry.dates.length)+' · '+money(entry.price)+(entry.rink?textFor('，冰场门票另付',', rink fees extra'):''));
+  entry.row.querySelector('summary').setAttribute('aria-label',textFor('上课日期 · ','Class dates · ')+desc+' · '+countLabel(entry.dates.length));
+ }
+ const printLabel = textFor('打印全部课表','Print full schedule');
+ byId('print').title=printLabel;
+ byId('print').setAttribute('aria-label',printLabel);
+ byId('closeReview').setAttribute('aria-label',textFor('关闭','Close'));
+ document.title=textFor('2027 春季选课','Spring 2027 enrollment')+' · Bay Area and Silicon Valley Speed Skating Club';
+}
+function element(tag,cls,content){
+ const node=document.createElement(tag);
+ if(cls)node.className=cls;
+ if(content)node.textContent=content;
+ return node;
+}
+function removeChoice(entry,index) {
+ entry.input.checked=false;
+ refresh();
+ const next=byId('lines').querySelectorAll('.remove');
+ if(next.length) next[Math.min(index,next.length-1)].focus();
+ else closePanel(entry);
+}
+function renderLine(entry,index){
+ const li=element('li');
+ const desc=element('div','description',slot(entry));
+ const math=element('div','',countLabel(entry.dates.length)+' × '+money(entry.rate));
+ desc.append(math);
+ const remove=element('button','remove',textFor('移除','Remove'));
+ remove.type='button';
+ remove.setAttribute('aria-label',textFor('移除','Remove ')+title(entry)+' · '+slot(entry));
+ remove.addEventListener('click',()=>removeChoice(entry,index));
+ li.append(element('strong','',title(entry)),element('div','subtotal',money(entry.price)),desc,remove);
+ return li;
+}
+// Derive the active category from the checked boxes on every change, including
+// removal from review, filter changes, and restoration from the browser cache.
+const programs=all('#schedule .program');
+function restrictCategory(){
+ const current=choices.find(entry=>entry.input.checked && !entry.input.disabled)
+             ||choices.find(entry=>entry.input.checked);
+ const active=current?.group;
+ for(const group of programs){
+  const locked=Boolean(active && group!==active);
+  group.classList.toggle('locked',locked);
+  group.querySelector('.group-lock').hidden=!locked;
+ }
+ for(const entry of choices){
+  const blocked=Boolean(active && entry.group!==active);
+  const box=entry.input;
+  box.disabled=blocked;
+  if(blocked){
+   box.checked=false;
+   box.setAttribute('aria-describedby','why-'+entry.group.dataset.program);
+  }else{
+   box.removeAttribute('aria-describedby');
+  }
+ }
+ return choices.filter(entry=>entry.input.checked && !entry.input.disabled);
+}
+const changeDialog=byId('changeGroup');
+let switchTarget=null;
+function clearClasses(){
+ choices.forEach(entry=>entry.input.checked=false);
+ refresh();
+}
+for(const group of programs){
+ group.querySelector('.switch-group').addEventListener('click',()=>{
+  const count=choices.filter(entry=>entry.input.checked).length;
+  if(!group.classList.contains('locked') || !count) return;
+  switchTarget=group;
+  const name=localized(group,'h3');
+  byId('switchTitle').textContent=textFor('切换至「'+name+'」？','Switch to '+name.toLowerCase()+'?');
+  byId('switchNote').textContent=textFor('将移除当前已选的 '+count+' 门课。切换后，请重新勾选想参加的课程。','This will remove '+(count===1?'your selected class':count===2?'both selected classes':'your '+count+' selected classes')+'. You can then choose classes in the new category.');
+  changeDialog.showModal();
+ });
+}
+byId('keepGroup').addEventListener('click',()=>changeDialog.close());
+byId('confirmGroup').addEventListener('click',()=>{
+ const target=switchTarget;
+ changeDialog.close();
+ if(!target) return;
+ clearClasses();
+ const first=target.querySelector('.choose');
+ first.focus({preventScroll:true});
+ target.scrollIntoView({block:'start'});
+});
+changeDialog.addEventListener('close',()=>{switchTarget=null});
+function refresh(){
+ const selected=restrictCategory();
+ const size=selected.length;
+ const count=selected.reduce((sum,entry)=>sum+entry.dates.length,0);
+ const total=selected.reduce((sum,entry)=>sum+entry.price,0);
+ const iceCount=selected.reduce((sum,entry)=>sum+(entry.rink?entry.dates.length:0),0);
+ byId('selectedCount').textContent=size?textFor('每周已选 '+size+' 门课',size+(size===1?' weekly class':' weekly classes')):textFor('尚未选课','No classes selected');
+ byId('selectedDetail').textContent=size?textFor('全季共 '+count+' 节课',countLabel(count)+' this session'):textFor('限选一组，组内可多选','Choose classes in one category');
+ byId('total').textContent=money(total);
+ byId('fee-flag').hidden=!iceCount;
+ reviewButton.disabled=!size;
+ byId('reviewTotal').textContent=money(total);
+ byId('lessonTotal').textContent=textFor('全季共 '+count+' 节课',countLabel(count)+' this session');
+ byId('feeDetail').hidden=!iceCount;
+ byId('feeDetail').textContent=iceCount?textFor('以上学费不含 '+iceCount+' 节冰上课的冰场门票，门票需另付。','Pay rink admission separately for the '+iceCount+' ice lessons.'):'';
+ byId('lines').replaceChildren(...selected.map(renderLine));
+}
+function closePanel(last){
+ reviewPanel.close();
+ if(reviewButton.disabled){
+  const firstVisible=choices.find(entry=>!entry.row.hidden);
+  const focusChoice=last && !last.row.hidden?last:firstVisible;
+  if(focusChoice)focusChoice.input.focus();
+ }
+}
+reviewButton.addEventListener('click',()=>{if(!reviewButton.disabled){reviewPanel.showModal();reviewPanel.querySelector('.review-body').scrollTop=0;}});
+byId('closeReview').addEventListener('click',()=>closePanel());
+byId('edit').addEventListener('click',()=>closePanel());
+byId('resetChoices').addEventListener('click',()=>{
+ clearClasses();closePanel();
+});
+byId('print').addEventListener('click',()=>window.print());
+all('[data-lang]').forEach(button=>button.addEventListener('click',()=>{
+ document.documentElement.lang=button.dataset.lang;
+ all('[data-lang]').forEach(b=>b.setAttribute('aria-pressed',String(b===button)));
+ updateLabels();refresh();
+}));
+all('[data-filter]').forEach(button=>button.addEventListener('click',()=>{
+ const mode=button.dataset.filter;
+ all('[data-filter]').forEach(b=>b.setAttribute('aria-pressed',String(b===button)));
+ choices.forEach(entry=>{
+  entry.row.hidden=mode!=='all'&&!entry.row.dataset.tags.split(' ').includes(mode);
+ });
+ all('.program').forEach(group=>group.hidden=!group.querySelector('.item:not([hidden])'));
+}));
+// Start in the browser's preferred language. Changing language keeps the same choices.
+if (!/^zh(?:-|$)/i.test(navigator.language)) {
+ document.documentElement.lang='en';
+ all('[data-lang]').forEach(button=>button.setAttribute('aria-pressed',String(button.dataset.lang==='en')));
+}
+updateLabels();refresh();
+window.addEventListener('pageshow',refresh);
+function sizeBar(){
+ document.documentElement.style.setProperty('--bar-height',Math.ceil(byId('cart').getBoundingClientRect().height)+'px');
+}
+sizeBar();
+if('ResizeObserver' in window) new ResizeObserver(sizeBar).observe(byId('cart'));
+</script>
+</body>
+</html>
