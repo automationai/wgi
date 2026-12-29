@@ -1,0 +1,111 @@
+/* Spring 2027 enrollment. Keep the site theme's typography and color palette. */
+header.wp-block-template-part .wp-block-navigation .svss-nav {
+  color: var(--wp--preset--color--primary);
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.svss-hero, .svss-schedule {
+  color: var(--wp--preset--color--foreground);
+  line-height: 1.55;
+}
+.svss-hero h1 {
+  margin: .25em 0;
+  font-size: clamp(2.15rem, 4vw, 3.75rem);
+  line-height: 1.08;
+  text-wrap: balance;
+}
+.svss-hero p, .svss-schedule p { margin: .75em 0; }
+.svss-hero .svss-season {
+  color: var(--wp--preset--color--primary);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: .1em;
+  font-size: .9rem;
+}
+.svss-dates { font-weight: 600; }
+.svss-note { color: #504d60; font-size: .95rem; }
+.svss-actions, .svss-intro {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem 1.6rem;
+}
+.svss-actions { margin: 1.5rem 0 1rem; font-weight: 600; }
+main a.svss-enroll {
+  display: inline-block;
+  padding: .82em 1.65em;
+  color: white;
+  background: var(--wp--preset--color--primary);
+  border-radius: 2em;
+  text-decoration: none;
+  line-height: 1.4;
+  font-weight: 700;
+  white-space: nowrap;
+}
+main a.svss-enroll:hover { background: var(--wp--preset--color--secondary); }
+main a.svss-enroll:focus-visible { outline: 3px solid #166bcc; outline-offset: 4px; }
+#schedule-section { margin-block: clamp(2rem, 5vw, 4rem); }
+.svss-intro { justify-content: space-between; }
+.svss-schedule h2 {
+  font-size: clamp(1.35rem, 2vw, 1.75rem);
+  margin: 0;
+  line-height: 1.3;
+}
+.svss-groups {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.5rem;
+  margin: 2rem 0;
+}
+.svss-groups section {
+  padding: clamp(1.25rem, 3vw, 2.25rem);
+  background: #f5f4fb;
+  border-radius: 1rem;
+}
+.svss-groups h3 { margin: .2em 0; font-size: 1.18rem; }
+.svss-groups ul { padding: 0; margin: 0; list-style: none; }
+.svss-groups li {
+  border-top: 1px solid #d4cfea;
+  padding-top: 1.15rem;
+  margin-top: 1.15rem;
+}
+.svss-groups li p { margin: .25rem 0; }
+.svss-groups li a { font-size: .95rem; text-underline-offset: .2em; }
+.svss-rate strong { color: var(--wp--preset--color--primary); font-size: 1.3rem; }
+@media (max-width: 781px) {
+  .svss-groups { grid-template-columns: 1fr; }
+  .svss-actions { gap: 1rem; }
+}
+
+/* Keep the language switch with the rest of the menu. */
+@media (min-width: 980px) {
+  header.wp-block-template-part .wp-block-navigation__container {
+    gap: clamp(1rem, 1.7vw, 2rem);
+    flex-wrap: nowrap;
+    white-space: nowrap;
+  }
+  header.wp-block-template-part .wp-block-site-title { text-wrap: balance; }
+  header.wp-block-template-part .wp-block-site-logo { flex-shrink: 0; }
+}
+@media (max-width: 979px) {
+  header.wp-block-template-part .wp-block-navigation .wp-block-navigation__responsive-container-open {
+    display: flex;
+    padding: .5rem;
+  }
+  header.wp-block-template-part .wp-block-navigation .wp-block-navigation__responsive-container:not(.is-menu-open) {
+    display: none;
+  }
+  header.wp-block-template-part .wp-block-navigation .wp-block-navigation__responsive-container.is-menu-open {
+    padding: 1.25rem;
+  }
+}
+.svss-groups li a::after { content: " ↗"; }
+.svss-intro h2 { text-wrap: balance; }
+
+.svss-help { margin-top: 1rem; color: #504d60; font-size: .95rem; }
+.svss-help summary { cursor: pointer; font-weight: 600; }
+.svss-help p { margin: .5rem 0; }
+@media (min-width: 782px) {
+  .svss-groups li { min-height: 9rem; }
+}
