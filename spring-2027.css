@@ -109,3 +109,22 @@ main a.svss-enroll:focus-visible { outline: 3px solid #166bcc; outline-offset: 4
 @media (min-width: 782px) {
   .svss-groups li { min-height: 9rem; }
 }
+
+.svss-trial .svss-groups section {
+  background: white;
+  display: flex;
+  flex-direction: column;
+  scroll-margin-top: 2rem;
+}
+.svss-trial .svss-enroll {
+  margin: auto auto 1rem;
+  text-align: center;
+  white-space: normal;
+}
+.svss-trial section p:last-of-type { padding-bottom: 1rem; }
+.svss-trial .trial-code {
+  display: grid;
+  justify-items: center;
+  font-size: .95rem;
+}
+.svss-trial .trial-code img { max-width: 100%; height: auto; }
