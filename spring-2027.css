@@ -116,15 +116,25 @@ main a.svss-enroll:focus-visible { outline: 3px solid #166bcc; outline-offset: 4
   flex-direction: column;
   scroll-margin-top: 2rem;
 }
-.svss-trial .svss-enroll {
-  margin: auto auto 1rem;
+.svss-trial .trial-booking {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 1.25rem;
+  margin-bottom: 1.5rem;
+  padding: clamp(1rem, 3vw, 2rem);
+  border-radius: 1rem;
+  background: #f5f4fb;
+}
+.trial-booking p { margin: .65rem 0; }
+.trial-booking .svss-enroll {
+  margin-top: .5rem;
+  max-width: 100%;
   text-align: center;
   white-space: normal;
 }
-.svss-trial section p:last-of-type { padding-bottom: 1rem; }
-.svss-trial .trial-code {
-  display: grid;
-  justify-items: center;
-  font-size: .95rem;
+.trial-booking img { max-width: 100%; height: auto; }
+@media (max-width: 700px) {
+  .svss-trial .trial-booking { grid-template-columns: 1fr; }
+  .trial-booking img { justify-self: center; }
 }
-.svss-trial .trial-code img { max-width: 100%; height: auto; }
