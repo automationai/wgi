@@ -1,0 +1,322 @@
+<!-- Generated SVSS public schedule. Regenerate when enrollment dates change. -->
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SVSS · Spring 2027</title>
+<style>*{box-sizing:border-box}
+body{margin:0;font:16px/1.45 system-ui,sans-serif;background:#f3f7fb;color:#102e4b}
+header{padding:22px max(5%,(100% - 1200px)/2) 30px;background:linear-gradient(155deg,transparent 64%,#ffffff09 64% 69%,transparent 69% 72%,#ffffff0a 72% 77%,transparent 77%),linear-gradient(106deg,#0c2443,#175795);color:white;border-bottom:4px solid #55d6cb}
+.brand,nav,.filters,footer,.pager,.view,#sports,strong{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.brand,nav,.filters,footer{justify-content:space-between}
+strong{font-size:23px;letter-spacing:1px;font-style:italic}
+h1{font-size:clamp(26px,4vw,38px);margin:16px 0 2px;letter-spacing:-.6px}
+#term{color:#d9efff}
+main{width:min(1200px,92%);margin:24px auto}
+button,select,.action{font:600 14px system-ui;color:#174b83;background:white;border:1px solid #ccdae8;border-radius:9px;min-height:40px;padding:8px 14px;cursor:pointer}
+button:disabled{opacity:.4;cursor:default}
+button:enabled:hover,select:hover,.action:hover{border-color:#296fc4;box-shadow:0 2px 6px #1234}
+[aria-pressed=true],.action,#download{background:#1753a8;color:white;border-color:#1753a8}
+.pager button,#close{font-size:24px;line-height:1}
+h2{margin:0;font-size:23px}
+.pager h2{text-align:center;min-width:185px}
+.filters{margin:18px 0}
+.roller{--ink:#006856;--bg:#dcf6ee;--stripe:#0ba17d}
+.ice{--ink:#164faa;--bg:#e5efff;--stripe:#3b81ed}
+.dryland{--ink:#82430a;--bg:#fff1d9;--stripe:#db8417}
+.dot{display:inline-block;border-radius:50%;background:var(--stripe);width:9px;height:9px;margin-right:6px}
+aside{margin-bottom:14px;border-radius:8px;background:#fff2df;color:#804400;padding:10px 16px}
+#calendar{background:white;border:1px solid #cfdeee;border-radius:14px;overflow:hidden;box-shadow:0 5px 18px #22385208}
+.month{display:grid;grid-template-columns:repeat(7,minmax(0,1fr))}
+.weekday{background:#132f50;color:white;text-align:center;padding:10px 0;font-size:14px}
+.day{min-height:94px;padding:7px;border-right:1px solid #e2eaf2;border-bottom:1px solid #e2eaf2;font-size:14px;font-weight:600}
+.off{color:#9aa9ba;background:#f7f9fc}
+.break{background:#fff7eb;color:#814300}
+.break small{display:block}
+.event{width:100%;text-align:left;display:block;background:var(--bg);color:var(--ink);border:0;border-left:3px solid var(--stripe);border-radius:5px;margin:4px 0;padding:6px;font-size:13px;overflow-wrap:anywhere}
+.event span{display:block;font-weight:500;font-size:12px}
+.agenda section{padding:14px 20px;border-bottom:1px solid #dce6f1}
+.agenda .event{font-size:15px;padding:10px 12px}
+.agenda .event span{font-size:14px}
+footer{padding:18px 0;color:#47617e;font-size:14px}
+dialog{width:min(410px,94%);padding:24px;border:0;border-radius:18px;color:inherit}
+dialog::backdrop{background:#081e3e88}
+#close{float:right}
+a{color:#154fa6}
+.action{display:block;text-align:center;text-decoration:none;margin-top:12px}
+@media(max-width:940px){
+ main{width:95%}.day{min-height:65px;padding:4px}
+ .month .event{padding:3px 0;font-size:0;min-height:24px;border-width:2px}
+ .month .event span{font-size:11px;letter-spacing:-.4px}
+ .break small{font-size:10px;overflow-wrap:anywhere}
+}
+@media(max-width:680px){
+ main{margin-top:14px}.pager{width:100%;justify-content:space-between}.view{width:100%}.view button{flex:1}
+ .filters{margin:10px 0}select{width:100%}#sports{gap:4px;width:100%}#sports button{flex:auto;padding:5px;font-size:13px}
+ .agenda section{padding:12px}.weekday{font-size:12px}#term{font-size:14px}
+ .month .event{min-height:34px}.day{padding:2px}.dot{margin-right:3px;width:7px;height:7px}
+}
+
+.event .short{display:none}
+@media(max-width:940px){.month .event .short{display:block}.month .event .long{display:none}}
+
+.swap{display:block;font:700 12px system-ui;letter-spacing:0}
+@media(max-width:940px){.month .swap{font-size:10px}}
+
+.home{color:white;text-decoration:none}.credit{font-size:14px;text-align:center;color:#47617e}
+</style>
+<header>
+ <div class="brand"><a class="home" href="https://westgreeninternational.com/"><strong><svg width="38" height="32" viewBox="0 0 38 32" aria-hidden="true"><path fill="#72e5d5" d="M0 24 19 4h7L7 24zm11 0L30 4h7L18 24zM1 27h24l8-6-6 9H1z"/></svg> SVSS</strong></a><button id="language"></button></div>
+ <h1 id="heading"></h1><div id="term"></div>
+</header>
+<main>
+ <nav><div class="pager"><button id="prev">‹</button><h2 id="month" aria-live="polite"></h2><button id="next">›</button></div>
+ <div class="view"><button id="grid"></button><button id="list"></button></div></nav>
+ <section class="filters"><div id="sports"></div><select id="location"></select></section>
+ <aside id="notice"></aside>
+ <div id="calendar"></div>
+ <footer><span id="count"></span><button id="download"></button></footer>
+<p class="credit">© 2027 West Green International Inc. · <a href="https://r.rednote.com/m/2dHpo215TWP" target="_blank" rel="noopener noreferrer">RedNote (小红书)</a></p>
+</main>
+<dialog><button id="close">×</button><div id="details"></div></dialog>
+<script>const schedule = {
+  "start": "2027-01-09",
+  "end": "2027-03-31",
+  "breaks": [
+    "2027-02-08",
+    "2027-02-09",
+    "2027-02-10",
+    "2027-02-11",
+    "2027-02-12",
+    "2027-02-13",
+    "2027-02-14"
+  ],
+  "classes": [
+    {
+      "id": "palo-alto-sat",
+      "weekday": 6,
+      "type": "roller",
+      "from": "12:00",
+      "to": "13:00",
+      "en": "12:00–1:00 PM",
+      "name": "Palo Alto",
+      "address": "Ray Field | Palo Alto High School",
+      "group": "Kids",
+      "zhGroup": "儿童班"
+    },
+    {
+      "id": "moraga-sat",
+      "weekday": 6,
+      "type": "roller",
+      "from": "14:30",
+      "to": "15:30",
+      "en": "2:30–3:30 PM",
+      "name": "Moraga",
+      "address": "1233 Camino Pablo, Moraga, CA 94556",
+      "group": "Kids",
+      "zhGroup": "儿童班"
+    },
+    {
+      "id": "santa-clara-st-sun",
+      "weekday": 0,
+      "type": "roller",
+      "from": "16:00",
+      "to": "17:00",
+      "en": "4:00–5:00 PM",
+      "name": "San Jose",
+      "address": "345 W Santa Clara St, San Jose, CA 95110"
+    },
+    {
+      "id": "lynbrook-wed",
+      "weekday": 3,
+      "type": "dryland",
+      "from": "17:00",
+      "to": "18:30",
+      "en": "5:00–6:30 PM",
+      "name": "Lynbrook High School",
+      "address": "1280 Johnson Ave, San Jose, CA 95129",
+      "group": "Advanced kids",
+      "zhGroup": "儿童进阶班"
+    },
+    {
+      "id": "oakland-sat",
+      "weekday": 6,
+      "type": "ice",
+      "from": "16:30",
+      "to": "19:00",
+      "en": "4:30–7:00 PM",
+      "name": "Oakland Ice Center",
+      "address": "519 18th St, Oakland, CA 94612"
+    },
+    {
+      "id": "sharks-sun",
+      "weekday": 0,
+      "type": "ice",
+      "from": "10:00",
+      "to": "13:00",
+      "en": "10:00 AM–1:00 PM",
+      "name": "Sharks Ice at San Jose",
+      "address": "1500 S 10th St, San Jose, CA 95112"
+    }
+  ]
+};
+
+'use strict';
+const el = id => document.getElementById(id);
+const dialog = document.querySelector('dialog');
+const venues = schedule.classes;
+const params = new URLSearchParams(location.search);
+let zh = params.get('lang') === 'zh';
+let agenda = matchMedia('(max-width:940px)').matches;
+let sport = 'all', venue = '';
+const tr = (en,cn) => zh ? cn : en;
+const label = type => ({
+ all:tr('All','全部'), roller:tr('Inline','轮滑'), ice:tr('Ice','冰上'), dryland:tr('Dryland','陆训')
+})[type];
+const date = iso => new Date(iso+'T00:00:00Z');
+const format = (iso,options) => date(iso).toLocaleDateString(tr('en-US','zh-CN'),{...options,timeZone:'UTC'});
+const full = iso => format(iso,{weekday:'long',month:'long',day:'numeric'});
+const time = c => zh ? c.from+'–'+c.to : c.en;
+// These exceptions apply only to the published-style calendar, never tuition.
+const calendarStart=schedule.start;
+const substitute = {'2027-01-17':'sharks-sun'};
+function meeting(iso,c){
+ if(substitute[iso]!==c.id)return c;
+ const site=venues.find(v=>v.id==='santa-clara-st-sun');
+ return {...site,original:c.id,from:'10:00',to:'12:30',en:'10:00 AM–12:30 PM'};
+}
+const days = [];
+for(let d=date(calendarStart);d<=date(schedule.end);d.setUTCDate(d.getUTCDate()+1)){
+ const iso=d.toISOString().slice(0,10);
+ const closed=schedule.breaks.includes(iso);
+ const classes=closed ? [] : venues.filter(c=>c.weekday===d.getUTCDay())
+   .map(c=>meeting(iso,c)).sort((a,b)=>a.from.localeCompare(b.from));
+ days.push({iso,closed,classes});
+}
+const months=[...new Set(days.map(d=>d.iso.slice(0,7)))];
+const now=new Intl.DateTimeFormat('sv-SE',{timeZone:'America/Los_Angeles'}).format(new Date());
+let page=Math.max(0,months.indexOf(now.slice(0,7)));
+const selected=c=>(sport==='all'||sport===c.type)&&(!venue||venue===c.id);
+const matches=()=>days.filter(d=>d.iso.startsWith(months[page])).flatMap(d=>d.classes.filter(selected).map(c=>({iso:d.iso,c})));
+const activity=c=>c.original?tr('Inline speedskating','速度轮滑'):label(c.type);
+const title=c=>activity(c)+' · '+c.name;
+const badge=c=>'<i class="dot"></i>'+label(c.type);
+function render(){
+ document.documentElement.lang=tr('en','zh-Hans');
+ document.querySelector('.home').href='https://westgreeninternational.com/'+tr('','zh/');
+ document.title='SVSS · '+tr('Class calendar','课程日历');
+ el('heading').textContent=tr('Class calendar','课程日历');
+ el('term').textContent=tr('Spring 2027 · Session 1 · Jan 9 – Mar 31 · Pacific time','2027 春季 · 第一期 · 1月9日–3月31日 · 太平洋时间');
+ el('language').textContent=tr('简体中文','English');
+ const first=months[page]+'-01';
+ el('month').textContent=format(first,{month:'long',year:'numeric'});
+ el('prev').disabled=!page;
+ el('next').disabled=page===months.length-1;
+ el('prev').ariaLabel=tr('Previous month','上个月');
+ el('next').ariaLabel=tr('Next month','下个月');
+ el('grid').textContent=tr('Month','月历');
+ el('list').textContent=tr('List','列表');
+ el('grid').ariaPressed=String(!agenda);
+ el('list').ariaPressed=String(agenda);
+ el('sports').innerHTML=['all','roller','ice','dryland'].map(t=>
+  '<button class="'+t+'" data-type="'+t+'" aria-pressed="'+(sport===t)+'">'+(t==='all'?'':'<i class="dot"></i>')+label(t)+'</button>').join('');
+ const select=el('location');
+ select.ariaLabel=tr('Location','地点');
+ select.replaceChildren(new Option(tr('All locations','全部地点'),''));
+ for(const c of venues.filter(c=>sport==='all'||sport===c.type))select.add(new Option(c.name,c.id));
+ select.value=venue;
+ const active=days.filter(d=>d.iso.startsWith(months[page]));
+ const pauses=active.filter(d=>d.closed);
+ const notice=el('notice');
+ notice.hidden=!pauses.length && months[page]!=='2027-01';
+ notice.textContent=months[page]==='2027-01'
+  ? tr('Sun, Jan 17 · No Sharks Ice session. Inline speedskating instead, 10:00 AM–12:30 PM at 345 W Santa Clara St, San Jose. The 4 PM class is unchanged.',
+       '1月17日（周日）· Sharks Ice 上午冰上课改为速度轮滑，10:00–12:30，地点为 345 W Santa Clara St, San Jose。16:00 的轮滑课照常。')
+  : tr('Competition break · No classes February 8–14','比赛休息周 · 2月8日至14日停课');
+ const calendar=el('calendar');
+ calendar.className=agenda?'agenda':'month';
+ calendar.replaceChildren();
+ if(!agenda){
+  for(const w of tr(['Sun','Mon','Tue','Wed','Thu','Fri','Sat'],[...'日一二三四五六']))
+   calendar.insertAdjacentHTML('beforeend','<div class="weekday">'+w+'</div>');
+  for(let n=0;n<date(first).getUTCDay();n++)calendar.insertAdjacentHTML('beforeend','<div class="day off"></div>');
+ }
+ const last=new Date(Date.UTC(date(first).getUTCFullYear(),date(first).getUTCMonth()+1,0)).getUTCDate();
+ for(let n=1;n<=last;n++){
+  const iso=months[page]+'-'+String(n).padStart(2,'0');
+  const d=active.find(x=>x.iso===iso);
+  const events=d?.classes.filter(selected)||[];
+  if(agenda&&!events.length)continue;
+  const cell=document.createElement('section');
+  cell.className=agenda?'':'day'+(!d?' off':d.closed?' break':'');
+  cell.innerHTML=agenda?'<b>'+full(iso)+'</b>':String(n);
+  if(d?.closed)cell.innerHTML+='<small>'+tr('Break','停课')+'</small>';
+  for(const c of events){
+   const b=document.createElement('button');
+   b.className='event '+c.type;
+   b.dataset.date=iso;
+   b.dataset.course=c.original||c.id;
+   b.ariaLabel=full(iso)+' '+title(c)+' '+time(c);
+   b.innerHTML=(c.original?'<strong class="swap">'+tr('Ice → Inline','冰上改轮滑')+'</strong>':agenda?label(c.type)+' · ':'')+c.name+'<span class="long">'+time(c)+'</span><span class="short">'+c.from+'</span>';
+   b.onclick=()=>show(iso,c);
+   cell.append(b);
+  }
+  calendar.append(cell);
+ }
+ const count=matches().length;
+ el('count').textContent=tr(count+' classes this month', '本月共 '+count+' 节课');
+ el('download').textContent=tr('Download month (.ics)','下载本月日历 (.ics)');
+ el('download').disabled=!count;
+}
+function show(iso,c){
+ el('close').ariaLabel=tr('Close','关闭');
+ const group=zh?c.zhGroup:c.group;
+ const link='https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(c.address);
+ const start=instant(iso,c.from), end=instant(iso,c.to);
+ const google=new URLSearchParams({action:'TEMPLATE',text:'SVSS · '+title(c),dates:start+'/'+end,location:c.address});
+ el('details').innerHTML='<p class="'+c.type+'">'+badge(c)+(group?' · '+group:'')+'</p><h2>'+c.name+'</h2>'+
+  (c.original?'<p>'+tr('Inline speedskating replaces the Sharks Ice session today.','今天的 Sharks Ice 冰上课改为速度轮滑。')+'</p>':'')+
+  '<p>'+full(iso)+'<br>'+time(c)+tr(' Pacific time',' 太平洋时间')+'</p>'+
+  '<p><a target="_blank" rel="noopener noreferrer" href="'+link+'">'+c.address+' ↗</a></p>'+
+  (c.type==='ice'?'<p>'+tr('Rink admission is separate.','冰场入场费另付。')+'</p>':'')+
+  '<a class="action" target="_blank" rel="noopener noreferrer" href="https://calendar.google.com/calendar/render?'+google+'">'+tr('Add to Google Calendar','添加到 Google 日历')+'</a>'+
+  '<button class="action" id="one">'+tr('Download class (.ics)','下载本节课 (.ics)')+'</button>';
+ el('one').onclick=()=>download([{iso,c}]);
+ dialog.showModal();
+}
+// Afternoon and morning classes are outside the DST transition window.
+function instant(iso,clock){
+ const local=new Date(iso+'T'+clock+':00Z');
+ const hour=Number(new Intl.DateTimeFormat('en-US',{timeZone:'America/Los_Angeles',hour:'2-digit',hourCycle:'h23'}).format(local));
+ local.setUTCHours(local.getUTCHours()+(local.getUTCHours()-hour+24)%24);
+ return stamp(local);
+}
+function stamp(d){return d.toISOString().replace(/[-:]/g,'').replace(/\.\d+Z/,'Z')}
+function download(events){
+ const lines=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//SVSS//Class Calendar//EN'];
+ for(const {iso,c} of events)lines.push('BEGIN:VEVENT','UID:'+(c.original||c.id)+'-'+iso+'@westgreeninternational.com',
+ 'DTSTAMP:'+stamp(new Date()),'DTSTART:'+instant(iso,c.from),'DTEND:'+instant(iso,c.to),
+ 'SUMMARY:SVSS · '+title(c),'LOCATION:'+c.address.replaceAll(',','\\,'),'END:VEVENT');
+ lines.push('END:VCALENDAR','');
+ const a=document.createElement('a');
+ a.href=URL.createObjectURL(new Blob([lines.join('\r\n')],{type:'text/calendar;charset=utf-8'}));
+ a.download='SVSS-'+(events.length===1?events[0].iso:months[page])+'.ics';
+ a.click();setTimeout(()=>URL.revokeObjectURL(a.href),3000);
+}
+el('prev').onclick=()=>{page--;render()};
+el('next').onclick=()=>{page++;render()};
+el('language').onclick=()=>{zh=!zh;render()};
+el('list').onclick=()=>{agenda=true;render()};
+el('grid').onclick=()=>{agenda=false;render()};
+el('sports').onclick=e=>{
+ const b=e.target.closest('button');if(!b)return;
+ sport=b.dataset.type;
+ if(venue&&!venues.some(selected))venue='';
+ render();el('sports').querySelector('[aria-pressed=true]').focus({preventScroll:true});
+};
+el('location').onchange=e=>{venue=e.target.value;render()};
+el('close').onclick=()=>dialog.close();
+el('download').onclick=()=>download(matches());
+render();
+</script>
+</html>
